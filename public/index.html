@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Parcial BD</title>
+</head>
+<body>
+
+    <h1>Gestión Académica</h1>
+
+    <!-- ===================== -->
+    <!-- CREAR PROFESOR -->
+    <!-- ===================== -->
+    <h2>Crear Profesor</h2>
+
+    <input type="text" id="name" placeholder="Nombre del profesor">
+    <button id="postBtn">Crear Profesor</button>
+
+    <p id="postSqlResult"></p>
+
+    <!-- ===================== -->
+    <!-- LISTAR PROFESORES -->
+    <!-- ===================== -->
+    <h2>Lista de Profesores</h2>
+
+    <button id="getAllBtn">Mostrar Profesores</button>
+
+    <ul id="getAllResult"></ul>
+
+
+    <!-- ===================== -->
+    <!-- CREAR TESIS -->
+    <!-- ===================== -->
+    <h2>Crear Tesis</h2>
+
+    <input type="text" id="titulo" placeholder="Título de la tesis">
+    <input type="text" id="tutor" placeholder="ID del tutor">
+
+    <button id="createTesisBtn">Crear Tesis</button>
+
+    <p id="tesisResult"></p>
+
+    <!-- ===================== -->
+    <!-- LISTAR TESIS -->
+    <!-- ===================== -->
+    <h2>Lista de Tesis</h2>
+
+    <button id="getTesisBtn">Mostrar Tesis</button>
+
+    <ul id="tesisList"></ul>
+
+
+    <!-- ===================== -->
+    <!-- SCRIPT -->
+    <!-- ===================== -->
+    <script src="js/sql.js"></script>
+
+</body>
+</html>
